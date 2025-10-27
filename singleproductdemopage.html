@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enhanced Design</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .hero-section {
+      background: linear-gradient(135deg, #004080 50%, #0077cc 50%);
+      color: white;
+      position: relative;
+      overflow: hidden;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      bottom: -50px;
+      left: 0;
+      /* width: 100%;
+      height: 100px;
+      background: white;
+      clip-path: polygon(0 0, 100% 100%, 0 100%); */
+    }
+    .hero-section h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+    .hero-section p {
+      font-size: 1.2rem;
+      margin: 10px auto;
+      max-width: 600px;
+    }
+    .info-section {
+      background: #f4f8fc;
+      padding: 60px 20px;
+    }
+    .info-card {
+      background: white;
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      padding: 30px 30px 30px 60px ;
+      text-align: left;
+      position: relative;
+      overflow: hidden;
+    }
+    .info-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 50px;
+      height: 100%;
+      background: linear-gradient(to bottom, #0077cc, #004080);
+      border-radius: 15px 0 0 15px;
+    }
+    .info-card h3 {
+      color: #004080;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .info-card ul {
+      list-style: none;
+      padding: 0;
+    }
+    .info-card ul li {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
+    .info-card ul li i {
+      color: #0077cc;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <div class="hero-section">
+    <h1>Scotmas Group</h1>
+    <p>Purify • Protect • Perform</p>
+    <p>Unique water sanitation and microflora enhancement program designed for exceptional performance.</p>
+  </div>
+
+  <!-- Information Section -->
+  <div class="info-section">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- Water Sanitation Card -->
+        <div class="col-md-6">
+          <div class="info-card">
+            <h3>Water Sanitation</h3>
+            <ul>
+              <li><i class="bi bi-check-circle-fill"></i> Ten times more powerful than Hydrogen Peroxide.</li>
+              <li><i class="bi bi-check-circle-fill"></i> Removes organic-bound biofilm and lime scale.</li>
+              <li><i class="bi bi-check-circle-fill"></i> Non-corrosive and safe for use.</li>
+              <li><i class="bi bi-check-circle-fill"></i> No risk of chemical burns or hazards.</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Microflora Enhancement Card -->
+        <div class="col-md-6">
+          <div class="info-card">
+            <h3>Microflora Enhancement</h3>
+            <ul>
+              <li><i class="bi bi-check-circle-fill"></i> Unique blend of organic acids for gut health.</li>
+              <li><i class="bi bi-check-circle-fill"></i> Competitive exclusion of pathogens.</li>
+              <li><i class="bi bi-check-circle-fill"></i> Boosts immune response and nutrient absorption.</li>
+              <li><i class="bi bi-check-circle-fill"></i> Reduces reliance on antibiotics and supplements.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.js"></script>
+</body>
+</html>
